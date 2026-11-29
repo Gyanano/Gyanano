@@ -8,14 +8,10 @@
   "prs": 64,
   "issues": 24,
   "reviews": 5,
-  "contributions": 6396,
-  "current_streak": 57,
-  "longest_streak": 57,
+  "contributions": 6438,
+  "current_streak": 58,
+  "longest_streak": 58,
   "weeks": [
-    {
-      "start": "2025-11-23",
-      "total": 1
-    },
     {
       "start": "2025-11-30",
       "total": 11
@@ -222,7 +218,11 @@
     },
     {
       "start": "2026-11-22",
-      "total": 232
+      "total": 242
+    },
+    {
+      "start": "2026-11-29",
+      "total": 32
     }
   ],
   "languages": [
@@ -256,5 +256,5 @@
     "level": "B+",
     "percentile": 42.8
   },
-  "generated_at": "2026-11-28 11:38 UTC"
+  "generated_at": "2026-11-29 11:50 UTC"
 }
