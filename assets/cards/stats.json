@@ -1,21 +1,17 @@
 {
   "user": "Gyanano",
   "name": "Gyanano",
-  "followers": 9,
+  "followers": 10,
   "repos": 25,
   "stars": 50,
-  "commits": 478,
-  "prs": 101,
+  "commits": 481,
+  "prs": 103,
   "issues": 24,
   "reviews": 5,
-  "contributions": 8250,
-  "current_streak": 85,
-  "longest_streak": 85,
+  "contributions": 8282,
+  "current_streak": 86,
+  "longest_streak": 86,
   "weeks": [
-    {
-      "start": "2025-12-21",
-      "total": 2
-    },
     {
       "start": "2025-12-28",
       "total": 13
@@ -222,18 +218,22 @@
     },
     {
       "start": "2026-12-20",
-      "total": 206
+      "total": 237
+    },
+    {
+      "start": "2026-12-27",
+      "total": 1
     }
   ],
   "languages": [
     {
       "name": "C",
-      "bytes": 20874551,
+      "bytes": 20874671,
       "percent": 66.2
     },
     {
       "name": "TypeScript",
-      "bytes": 6023890,
+      "bytes": 6024978,
       "percent": 19.1
     },
     {
@@ -254,7 +254,7 @@
   ],
   "rank": {
     "level": "A-",
-    "percentile": 37.4
+    "percentile": 37.0
   },
-  "generated_at": "2026-12-26 09:49 UTC"
+  "generated_at": "2026-12-27 10:09 UTC"
 }
